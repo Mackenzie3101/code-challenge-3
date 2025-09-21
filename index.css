@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+#main {
+  display: flex;
+  gap: 40px;
+}
+
+#movie-list {
+  width: 200px;
+}
+
+#movie-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+#movie-list li {
+  cursor: pointer;
+  padding: 5px 0;
+}
+
+#movie-details {
+  max-width: 500px;
+}
+
+#poster {
+  width: 100%;
+  height: auto;
+}
